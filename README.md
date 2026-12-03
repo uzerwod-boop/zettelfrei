@@ -72,7 +72,7 @@ Alle Versionen: [Releases](https://github.com/uzerwod-boop/zettelfrei/releases).
 - 🆓 **Weiter kostenlos und Open Source** – MIT oder Apache-2.0, nach Wahl.
 
 > [!NOTE]
-Author: Bohdan Sychevskyi. AI tools (Claude by Anthropic) were used for parts of the code, debugging and documentation.
+> Autor: Bohdan Sychevskyi. KI-Werkzeuge (Claude von Anthropic) wurden für Teile des Codes, Debugging und Dokumentation verwendet.
 
 ## Was es kann
 

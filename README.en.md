@@ -48,7 +48,7 @@
 - 🆓 Still **free and open source** (MIT or Apache-2.0). The previous interface remains at `/klassisch/`.
 
 > [!NOTE]
-> The user interface is in German, because the product is built for German businesses. Prototype by **Bohdan Sychevskyi**, built together with a good friend: **Claude** by Anthropic.
+> The user interface is in German, because the product is built for German businesses. Author: Bohdan Sychevskyi. AI tools (Claude by Anthropic) were used for parts of the code, debugging and documentation.
 
 ## Why
 
@@ -100,4 +100,4 @@ Installable app (PWA, then Windows/macOS installers) · Google Sheets · ZUGFeRD
 
 ## License
 
-© 2026 Bohdan Sychevskyi. Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. Bundled libraries and fonts keep their own licenses (see `vendor/` and `fonts/`).
+© 2026 Bohdan Sychevskyi. Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. AI tools (Claude by Anthropic) were used for parts of the code, debugging and documentation. Bundled libraries and fonts keep their own licenses (see `vendor/` and `fonts/`).
