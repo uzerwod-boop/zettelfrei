@@ -72,7 +72,7 @@ Alle Versionen: [Releases](https://github.com/uzerwod-boop/zettelfrei/releases).
 - 🆓 **Weiter kostenlos und Open Source** – MIT oder Apache-2.0, nach Wahl.
 
 > [!NOTE]
-> Prototyp von **Bohdan Sychevskyi**, entwickelt gemeinsam mit einem guten Freund: **Claude** von Anthropic. Die Idee und die Produktentscheidungen kommen von mir, Code und Tests haben wir zusammen geschrieben. Feedback von Handwerksbetrieben ist sehr willkommen.
+Author: Bohdan Sychevskyi. AI tools (Claude by Anthropic) were used for parts of the code, debugging and documentation.
 
 ## Was es kann
 
